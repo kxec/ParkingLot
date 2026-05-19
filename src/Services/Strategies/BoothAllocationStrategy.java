@@ -4,6 +4,8 @@ import Models.Booth;
 import Models.Enums.VehicleType;
 import Models.Gate;
 
+import java.util.List;
+
 public interface BoothAllocationStrategy {
-    Booth assignBooth(VehicleType vehicleType, Gate gate);
+    Booth assignBooth(List<Booth> booths , VehicleType vehicleType);
 }

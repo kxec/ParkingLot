@@ -27,7 +27,7 @@ public class TicketService {
         Gate gate = gateService.getGateById(gateId);
         Operator currOperator = gate.getCurrentOperator();
         Vehicle currVehicle = vehicleService.registerVehicle(vehicleNumber , vehicleType);
-        Booth assignedBooth = boothService.allocateBooth(vehicleType , gateId);
+        Booth assignedBooth = boothService.allocateBooth(vehicleType , gate);
 
         Ticket ticket = new Ticket();
         ticket.setGate(gate);
